@@ -7,7 +7,6 @@ import org.springframework.cloud.openfeign.EnableFeignClients;
 @SpringBootApplication
 @EnableFeignClients(basePackages = "ru.chamortsev.gate.client")
 public class GateServiceApplication {
-
 	public static void main(String[] args) {
 		SpringApplication.run(GateServiceApplication.class, args);
 	}
