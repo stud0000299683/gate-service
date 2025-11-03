@@ -11,7 +11,8 @@ public class FeignClientConfig {
     @Bean
     public StudentDataApi studentDataApi() {
         ApiClient apiClient = new ApiClient();
-        apiClient.setBasePath("http://localhost:8083"); // URL data-service
+        apiClient.setBasePath("http://localhost:8083");
         return apiClient.buildClient(StudentDataApi.class);
+
     }
 }

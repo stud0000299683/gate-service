@@ -1,20 +1,17 @@
 server:
   port: 8080
-  servlet:
-    context-path: /
 
 spring:
   application:
     name: gate-service
 
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+  api-docs:
+    enabled: true
+
 data:
   service:
     url: http://localhost:8083
-
-# Настройки Swagger
-springdoc:
-  api-docs:
-    path: /v3/api-docs
-  swagger-ui:
-    path: /swagger-ui.html
-    operations-sorter: method
